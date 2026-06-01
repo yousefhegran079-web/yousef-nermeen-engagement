@@ -1,0 +1,6 @@
+{
+  "name": "Yousef and Nermeen Wedding Invitation",
+  "description": "A premium luxury floral wedding invitation landing page for Yousef & Nermeen, featuring custom bilingual Arabic and English layout, interactive countdown, romantic quotes, details, maps, live RSPV, and a guestbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
